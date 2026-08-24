@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "html_studio": {
+      "title": "HTML Studio",
+      "description": "Local canvas-first visual HTML co-editor with source-first AI changes and unified Undo.",
+      "cwd": ".",
+      "command": "node",
+      "args": ["./server/dist/index.mjs", "--stdio"],
+      "startup_timeout_sec": 10,
+      "tool_timeout_sec": 3600
+    }
+  }
+}

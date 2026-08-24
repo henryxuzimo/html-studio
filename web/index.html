@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML Studio</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="studio-shell">
+      <header class="topbar">
+        <div class="project-identity">
+          <span class="brand-mark" aria-hidden="true">HS</span>
+          <div>
+            <strong id="project-name">HTML Studio</strong>
+            <span id="page-name">Connecting…</span>
+          </div>
+        </div>
+
+        <div class="viewport-controls" aria-label="Preview width">
+          <button type="button" data-viewport="100%" aria-pressed="true">Desktop</button>
+          <button type="button" data-viewport="820px">Tablet</button>
+          <button type="button" data-viewport="390px">Mobile</button>
+        </div>
+
+        <div class="session-controls">
+          <button id="safe-mode" class="status-button" type="button">Safe preview</button>
+          <button id="undo" type="button" disabled>Undo</button>
+        </div>
+      </header>
+
+      <main id="canvas" class="canvas">
+        <iframe
+          id="preview"
+          title="Editable HTML preview"
+          sandbox="allow-scripts allow-forms allow-modals allow-same-origin"
+        ></iframe>
+
+        <div id="selection-toolbar" class="floating-toolbar" hidden>
+          <span id="selection-tag" class="element-tag"></span>
+          <span class="toolbar-divider" aria-hidden="true"></span>
+          <button type="button" data-style-property="font-weight" data-style-value="700" aria-label="Bold"><strong>B</strong></button>
+          <button type="button" data-style-property="font-style" data-style-value="italic" aria-label="Italic"><em>I</em></button>
+          <button type="button" data-style-property="text-decoration" data-style-value="underline" aria-label="Underline"><u>U</u></button>
+          <span class="toolbar-divider" aria-hidden="true"></span>
+          <button type="button" data-style-property="text-align" data-style-value="left">Left</button>
+          <button type="button" data-style-property="text-align" data-style-value="center">Center</button>
+          <button type="button" data-style-property="text-align" data-style-value="right">Right</button>
+          <label class="color-control" aria-label="Text color">
+            <span>Color</span>
+            <input id="text-color" type="color" value="#182033">
+          </label>
+          <button id="replace-image" class="replace-image" type="button" hidden>Replace image</button>
+          <input id="image-file" type="file" accept="image/png,image/jpeg,image/gif,image/webp" hidden>
+        </div>
+
+        <div id="toast" class="toast" role="status" hidden></div>
+        <div id="startup-error" class="startup-error" role="alert" hidden></div>
+      </main>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

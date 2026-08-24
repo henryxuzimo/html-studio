@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: #f3f0ea; color: #171719; font-family: Arial, sans-serif; }
+nav { display: flex; justify-content: space-between; padding: 30px 5vw; }
+nav a { color: inherit; text-decoration: none; }
+main { position: relative; width: min(1180px, 90vw); margin: 9vh auto 0; }
+.eyebrow { margin: 0 0 24px; color: #6b6591; font-size: 12px; font-weight: 700; letter-spacing: .18em; }
+h1 { width: min(760px, 74vw); margin: 0; font-family: Georgia, serif; font-size: clamp(54px, 7vw, 104px); font-weight: 400; line-height: .94; letter-spacing: -.055em; }
+.lede { width: min(460px, 72vw); margin: 34px 0; color: #55525a; font-size: 18px; line-height: 1.55; }
+.cta { display: inline-block; padding-bottom: 5px; border-bottom: 1px solid; color: inherit; text-decoration: none; }
+.art { position: absolute; z-index: -1; top: -8vh; right: 0; width: 35vw; height: 64vh; border-radius: 48% 52% 42% 58%; background: radial-gradient(circle at 30% 30%, #ddd5ff, #9e91dd 48%, #585076); opacity: .82; transform: rotate(8deg); }

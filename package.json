@@ -1,0 +1,25 @@
+{
+  "name": "html-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local visual HTML co-editor for Codex",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs",
+    "start": "node server/dist/index.mjs --stdio"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.1",
+    "diff": "^8.0.2",
+    "parse5": "^7.3.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.9",
+    "happy-dom": "^20.10.6"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
